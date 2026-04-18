@@ -20,10 +20,10 @@
 # person_info[0] = "rohit"
 # print(person_info)
 #! Tuple
-# student1 = ("ashu", 234, False,"34r423")
+student1 = ("ashu", 234, False,"34r423")
 # print(student1)
 #! Set
-# student_roll= {1,1,2,3,4,4,5,6, "s", "s"}
+student_roll= {1,1,2,3,4,4,5,6, "s", "s"}
 # print(student_roll)
 #! Dictonary
 person ={"name":"ashutosh",
@@ -36,3 +36,7 @@ person1_age = person["age"]
 
 print(person1_name, person1_age)
 # "name":"ashutosh" key
+
+print(type(student1)) 
+print(type(person))
+print(type(student_roll))
